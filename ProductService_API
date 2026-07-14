@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "10148390-cc76-4bae-854c-0f6486fd455c",
+    "name": "Product API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49423576",
+    "_collection_link": "https://go.postman.co/collection/49423576-10148390-cc76-4bae-854c-0f6486fd455c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Save Product",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get Product By Id",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Update Product",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Product",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
